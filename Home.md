@@ -10,5 +10,8 @@ About me
 ## Skills
 * Java
   * Spring (진행중)
+  * OneLevelHero (RPG Based Game)
 
 * 자료구조
+
+* 디자인 패턴
