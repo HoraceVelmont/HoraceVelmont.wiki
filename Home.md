@@ -9,3 +9,6 @@ About me
 
 ## Skills
 * Java
+  * Spring (진행중)
+
+* 자료구조
